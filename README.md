@@ -79,7 +79,7 @@ Sou desenvolvedor apaixonado por construir **sistemas, aplicativos e sites** que
   <a href="https://github.com/GbzynTV"><img src="https://img.shields.io/badge/GitHub-GbzynTV-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="https://wa.me/5515996228860"><img src="https://img.shields.io/badge/WhatsApp-Contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <a href="mailto:gbzyntv@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-  <a href="https://www.linkedin.com/in/seu-linkedin"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/gbzin/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 </p>
 
 ---
